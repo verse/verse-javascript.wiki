@@ -21,6 +21,13 @@ To build minificated version of library you have to type following command:
 grunt requirejs
 ```
 
+Previous command is necessary to run, when API of library was changed. It will build/update two files:
+
+* `build/verse.amd.min.js`
+* `build/verse.standalone.min.js`
+
+Updated versions of these two files is also necessary to push to git repository.
+
 ## Testing Comunication with Verse Server ##
 
 To test communication with Verse server copy `./example/config.standalone.js` to `./example/config.js` and `./example/standalone.html` to `./example/index.html`. Modify these files:
